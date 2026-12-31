@@ -1,0 +1,5 @@
+# Kiểm tra API trực tiếp sau khi gỡ route DELETE (chạy server trên PORT=5199)
+
+GET /api/health -> 200 {"ok":true}
+DELETE /api/bookings/1 -> 404 {"error":"Không tìm thấy"}
+GET /api/bookings?owner=Nam -> 200 count: 2
